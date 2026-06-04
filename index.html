@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sistema de Control de Calificaciones</title>
+
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<h1>Sistema de Control de Calificaciones</h1>
+
+<div class="contenedor">
+
+    <form id="formulario">
+
+        <input type="text" id="cuenta" placeholder="Número de Cuenta">
+
+        <input type="text" id="nombre" placeholder="Nombre del Estudiante">
+
+        <input type="text" id="asignatura" placeholder="Asignatura">
+
+        <input type="number" id="parcial1" placeholder="Parcial I">
+
+        <input type="number" id="parcial2" placeholder="Parcial II">
+
+        <input type="number" id="parcial3" placeholder="Parcial III">
+
+        <button type="submit">Guardar</button>
+
+    </form>
+
+    <input
+        type="text"
+        id="buscar"
+        placeholder="Buscar estudiante..."
+    >
+
+    <div class="estadisticas">
+
+        <p>Total Estudiantes:
+            <span id="totalEstudiantes">0</span>
+        </p>
+
+        <p>Aprobados:
+            <span id="aprobados">0</span>
+        </p>
+
+        <p>Reprobados:
+            <span id="reprobados">0</span>
+        </p>
+
+        <p>Promedio General:
+            <span id="promedioGeneral">0</span>
+        </p>
+
+    </div>
+
+    <table>
+
+        <thead>
+
+            <tr>
+                <th>Cuenta</th>
+                <th>Nombre</th>
+                <th>Asignatura</th>
+                <th>P1</th>
+                <th>P2</th>
+                <th>P3</th>
+                <th>Promedio</th>
+                <th>Estado</th>
+                <th>Acciones</th>
+            </tr>
+
+        </thead>
+
+        <tbody id="tablaEstudiantes">
+
+        </tbody>
+
+    </table>
+
+</div>
+
+<script src="renderer.js"></script>
+
+</body>
+</html>
